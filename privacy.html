@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy policy – Popmoji</title>
+    <link rel="icon" href="favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <a href="./"><img src="icon.png" width="48" height="48" alt="Popmoji home" /></a>
+        <h1>Privacy policy</h1>
+      </header>
+
+      <p class="muted">Last updated 27 November 2026</p>
+      <p>This policy covers the Popmoji Chrome extension. Popmoji has no servers of its own. Everything it stores stays in your browser.</p>
+
+      <h2>Google account data</h2>
+      <p>When you sign in, Popmoji asks Google for these permissions:</p>
+      <ul>
+        <li><strong>See the custom emoji in your organization's Google Chat</strong> (<code>chat.customemojis.readonly</code>). Popmoji reads each emoji's name, ID and image to show them in Google Meet.</li>
+        <li><strong>Your email address and basic account identifier</strong> (<code>openid</code>, <code>email</code>). Popmoji shows which account is signed in, keeps you signed in to the same account, and uses your Workspace domain as a label.</li>
+      </ul>
+      <p>Popmoji cannot read your Chat messages, spaces, contacts, calendar, Drive or any other Google data.</p>
+
+      <h2>What is stored</h2>
+      <ul>
+        <li>The custom emoji list and images, in the extension's local storage and IndexedDB on your computer.</li>
+        <li>Your email address, Google account ID and Workspace domain, in the extension's local storage.</li>
+        <li>The Google access token, in the extension's session storage, which is held in memory and cleared when the browser closes.</li>
+        <li>Your settings and the time of the last sync.</li>
+      </ul>
+      <p>This data is never sent to the developer or to anyone else.</p>
+
+      <h2>Google Meet</h2>
+      <p>On meet.google.com, Popmoji adds your organization's emoji to the reaction bar and replaces incoming reactions with the matching custom emoji. To do this it reads the page elements of Meet's reaction controls and reaction animations.</p>
+      <p>Popmoji does not access your microphone or camera and does not read or record audio, video, chat messages, captions, or the participant list.</p>
+      <p>When you send a custom emoji, Popmoji sends a standard emoji through Meet's own reaction feature. Like any reaction, it is visible to everyone in the meeting.</p>
+      <p>Debug mode is off by default. If you turn it on, Popmoji records the structure of reaction-related page elements in the open Meet tab so the developer can adapt to changes in Meet. These labels can include participant names. The log stays in that tab and is discarded when the tab closes. It leaves your computer only if you copy it and share it yourself.</p>
+
+      <h2>Network requests</h2>
+      <p>Popmoji connects only to Google:</p>
+      <ul>
+        <li><code>accounts.google.com</code> to sign in.</li>
+        <li><code>chat.googleapis.com</code> to list your organization's custom emoji.</li>
+        <li><code>googleusercontent.com</code> to download emoji images.</li>
+      </ul>
+      <p>Popmoji has no analytics, tracking, advertising or remote code, and does not sell or share data.</p>
+
+      <h2>Google API Services User Data Policy</h2>
+      <p>Popmoji's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+      <h2>Deleting your data</h2>
+      <ul>
+        <li>"Clear cached data" in the Popmoji popup deletes the emoji list and images.</li>
+        <li>"Sign out" deletes the token and account details.</li>
+        <li>Removing the extension deletes everything it stored.</li>
+        <li>To revoke Popmoji's access to your Google account, open <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
+      </ul>
+
+      <h2>Changes</h2>
+      <p>Changes to this policy are published on this page with a new date.</p>
+
+      <h2>Contact</h2>
+      <p><a href="mailto:daniil.serafymov@gmail.com">daniil.serafymov@gmail.com</a></p>
+
+      <footer>
+        <p><a href="./">Popmoji home</a></p>
+        <p class="muted">Popmoji is not affiliated with or endorsed by Google.</p>
+      </footer>
+    </main>
+  </body>
+</html>
